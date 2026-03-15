@@ -38,3 +38,4 @@ Players choose a category, answer short quiz questions, and try to get the highe
 - Answers are checked case-insensitively.
 - Make sure all image and sound files stay in the same folder as `quiz.py`.
 - If audio does not play, check your system audio settings and that `pygame` is installed correctly.
+
